@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<di>, initial-scale=1.0">
+    <title>my brojec final</title>
+    <!--libaries  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Add -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add" /> -->
+    <!-- D -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=delete" /> -->
+    <!-- C -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=check" /> -->
+    <!-- E -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=edit" /> -->
+    <!-- Ca -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=calendar_month" /> -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        body {
+            background-color: rgb(30, 0, 77);
+            font-family: "Tajawal", sans-serif;
+
+
+        }
+
+        .task {
+            display: flex;
+            background-color: white;
+            padding: 4px;
+            border: solid black 1px;
+            transition: box-shadow 0.2s;
+            margin-bottom: 10px;
+        }
+        .done{
+            background-color: rgb(158,253, 160)
+        }
+
+        .task:hover {
+            box-shadow: 0px 3px 15px rgba(97, 97, 97, 0.843);
+        }
+
+        .t_table {
+            background-color: rgb(239, 239, 239);
+            width: 60%;
+            /* height: 500px; */
+            margin: 130px;
+        }
+
+        button {
+            border: none;
+            font-size: 20px;
+            box-shadow: 0px 3px 5px rgba(168, 168, 168, 0.38);
+
+        }
+
+        .circular {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            line-height: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="direction: rtl;">
+        <div>
+            <!-- center div -->
+            <div style="display: flex;justify-content: center;align-items: center;">
+                <!-- table -->
+                <div class="t_table">
+                    <!-- header -->
+                    <div
+                        style="width: 100%;text-align: center; background-color: rgb(92,52,155);color: white; padding-top:8px ; padding-bottom: 8px;">
+                        <h1 style="display: inline;">مهامي</h1>
+                        <button id="addbutton" class="circular"
+                            style="float: right; background: white; margin-right: 10px;">
+                            <span class="material-symbols-outlined">
+                                add
+                            </span>
+                        </button>
+                    </div>
+                    <!--// header //-->
+                    <!-- tasks -->
+                    <div id="tasks" style="padding: 20px;">
+                        <!-- tasks -->
+                        <!-- task -->
+                        <div class="task">
+
+                            <!-- info -->
+                            <div style="width: 70%;">
+                                <h2> قراءه كتاب</h2>
+                                <div>
+                                    <span class="material-symbols-outlined">
+                                        calendar_month
+                                    </span>
+                                    <span>
+                                        25/5/2026
+                                    </span>
+                                </div>
+
+                            </div>
+                            <!--// info //-->
+                            <!-- actions -->
+                            <div
+                                style="display: flex;justify-content: space-between;align-items: center; width: 20%;color: white;">
+                                <button class="circular" style="background-color: rgb(114, 0, 0);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        delete
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgb(0, 150, 30);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        check
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgba(0, 16, 197,0.692);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        edit
+                                    </span>
+                                </button>
+
+
+                            </div>
+                            <!-- actions -->
+
+
+
+
+
+
+                        </div>
+                        <!-- task -->
+                        <div class="task">
+
+                            <!-- info -->
+                            <div style="width: 70%;">
+                                <h2> قراءه كتاب</h2>
+                                <div>
+                                    <span class="material-symbols-outlined">
+                                        calendar_month
+                                    </span>
+                                    <span>
+                                        25/5/2026
+                                    </span>
+                                </div>
+
+                            </div>
+                            <!--// info //-->
+                            <!-- actions -->
+                            <div
+                                style="display: flex;justify-content: space-between;align-items: center; width: 20%;color: white;">
+                                <button class="circular" style="background-color: rgb(114, 0, 0);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        delete
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgb(0, 150, 30);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        check
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgba(0, 16, 197,0.692);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        edit
+                                    </span>
+                                </button>
+
+
+                            </div>
+                            <!-- actions -->
+
+
+
+
+
+
+                        </div>
+                        <!-- task -->
+                        <div class="task">
+
+                            <!-- info -->
+                            <div style="width: 70%;">
+                                <h2> قراءه كتاب</h2>
+                                <div>
+                                    <span class="material-symbols-outlined">
+                                        calendar_month
+                                    </span>
+                                    <span>
+                                        25/5/2026
+                                    </span>
+                                </div>
+
+                            </div>
+                            <!--// info //-->
+                            <!-- actions -->
+                            <div
+                                style="display: flex;justify-content: space-between;align-items: center; width: 20%;color: white;">
+                                <button class="circular" style="background-color: rgb(114, 0, 0);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        delete
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgb(0, 150, 30);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        check
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgba(0, 16, 197,0.692);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        edit
+                                    </span>
+                                </button>
+
+
+                            </div>
+                            <!-- actions -->
+
+
+
+
+
+
+                        </div>
+                        <!-- task -->
+                        <div class="task">
+
+                            <!-- info -->
+                            <div style="width: 70%;">
+                                <h2> قراءه كتاب</h2>
+                                <div>
+                                    <span class="material-symbols-outlined">
+                                        calendar_month
+                                    </span>
+                                    <span>
+                                        25/5/2026
+                                    </span>
+                                </div>
+
+                            </div>
+                            <!--// info //-->
+                            <!-- actions -->
+                            <div
+                                style="display: flex;justify-content: space-between;align-items: center; width: 20%;color: white;">
+                                <button class="circular" style="background-color: rgb(114, 0, 0);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        delete
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgb(0, 150, 30);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        check
+                                    </span>
+                                </button>
+                                <button class="circular" style="background-color: rgba(0, 16, 197,0.692);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        edit
+                                    </span>
+                                </button>
+
+
+                            </div>
+                            <!-- actions -->
+
+
+
+
+
+
+                        </div>
+                        <!--// task //-->
+
+                    </div>
+                    <!--// tasks //-->
+
+                </div>
+                <!--// table  //-->
+
+            </div>
+            <!--// center div //-->
+        </div>
+    </div>
+</body>
+<script>
+
+    var tasks = [
+        {
+            "title": "قراه كتاب",
+            "date": "26/5/2026",
+            "isdone": false,
+        },
+        {
+            "title": "انهاء المشروع النهائي",
+            "date": "26/5/2026",
+            "is done": false,
+        },
+        {
+            "title": "انهاء الجافاسكربت",
+            "date": "26/5/2026",
+            "isdone": true,
+        },
+        {
+            "title": "حل التحدي",
+            "date": "26/5/2026",
+            "isdone": true
+        },
+    ]
+        function gettasksfromstorage(){
+        var retrievedtask = JSON.parse(localStorage.getItem("tasks"))
+        
+        if(retrievedtask==null){
+            tasks=[]
+        }else{
+            tasks=retrievedtask
+        }
+    }
+        gettasksfromstorage()
+
+
+
+
+    function filltasks(){
+
+            document.getElementById("tasks").innerHTML = ""
+            var index=0
+            for (task of tasks) {
+                var content = 
+                    ` <div class="task ${task.isdone ? 'done':''}">
+                                                                
+                        <!-- info -->
+                        <div style="width: 70%;">
+                        <h2> ${task.title}</h2> 
+                        <div>
+                            <span class="material-symbols-outlined">
+                                calendar_month
+                            </span>
+                            <span>
+                                ${task.date}
+                            </span>
+                        </div>
+
+                        </div>
+                        <!--// info //-->
+                        <!-- actions -->
+                        <div style="display: flex;justify-content: space-between;align-items: center; width: 20%;color: white;">
+                            <button onclick="deletetask(${index})" class="circular" style="background-color: rgb(114, 0, 0);color: white;">
+                                <span class="material-symbols-outlined">
+                                    delete
+                                </span>
+                            </button>
+
+                            ${task.isdone ?`
+                                <button onclick="toggletask(${index})" class="circular" style="background-color: rgb(118, 0, 101);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        cancel
+                                    <span>
+                                </button>
+                                `:`
+                                <button onclick="toggletask(${index})" class="circular" style="background-color: rgb(0, 150, 30);color: white;">
+                                    <span class="material-symbols-outlined">
+                                        done
+                                    </span>
+                                </button>
+                            `}
+                            <button onclick="edittask(${index})" class="circular" style="background-color: rgba(0, 16, 197,0.692);color: white;">
+                                <span class="material-symbols-outlined">
+                                    edit
+                                </span>
+                            </button>
+                            
+
+                        </div>
+                        <!-- actions -->
+
+                    </div>`
+                document.getElementById("tasks").innerHTML += content
+                index++
+
+            }                    //`<h1>${task.title}</h1>` //"<h1>hello</h1>"
+    }
+    filltasks()
+
+    // var name=localStorage.getItem("name")
+    // alert(name)
+
+    document.getElementById("addbutton").addEventListener("click",function(){
+        //alert("yousef")
+        var now = new Date()
+        var date = now.getDate() +"/"+(now.getMonth()+1) +"/"+ now.getFullYear()+"|"+now.getHours()+":"+now.getMinutes()
+        var taskname = prompt("الرجاء ادخال عنوان المهمه")
+        //console.log(taskname)
+        var taskobject={
+            "title":taskname,
+            "date": date,
+            "is done" : false
+
+        }
+        tasks.push(taskobject)
+
+
+        // localStorage.setItem("name","yousef")
+        //var taskstring = JSON.stringify(tasks)
+      //  console.log(taskstring)
+       // localStorage.setItem("tasks",taskstring)
+       storagetasks()
+
+        filltasks()
+        
+
+    })
+    
+    function deletetask(index){
+        var task = tasks[index]
+        //var isconfirm=confirm("هل انت متاكد من حذف هذه المهمه ؟")
+        var isconfirm = confirm ("هل انت متاكد من حذف:" + task.title +"?")
+        if(isconfirm){
+            tasks.splice(index,1)
+            storagetasks()
+            filltasks()
+        }
+       // alert(index)
+        //tasks.splice(index,1)
+        //illtasks()
+
+
+    }
+    function edittask(index){
+        var task=tasks[index]
+        var newtaskname=prompt("الرجاء تحديد عنوان المهمة القادمة ",task.title)
+        //alert(newtaskname)
+        //var task=tasks[index]
+        task.title=newtaskname
+        storagetasks()
+        filltasks()
+
+    }
+    function toggletask(index){
+        var task = tasks[index]
+        if(task.isdone){
+            task.isdone=false
+        }else{
+            task.isdone=true
+        }
+        storagetasks()
+         filltasks()
+    }
+
+    //storage function
+    function storagetasks(){
+        var taskstring = JSON.stringify(tasks)
+      //  console.log(taskstring)
+        localStorage.setItem("tasks",taskstring)
+    }
+
+</script>
+
+</html>
